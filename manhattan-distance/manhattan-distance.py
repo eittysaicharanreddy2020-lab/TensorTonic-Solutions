@@ -11,4 +11,4 @@ def manhattan_distance(x: list, y: list) -> float:
 
     res= np.sum(np.abs(z))
     # Write code here
-    return float(abs(res))
+    return float((res))
