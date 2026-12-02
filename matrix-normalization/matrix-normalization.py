@@ -14,5 +14,4 @@ def matrix_normalization(matrix: list, axis=None, norm_type: str = "l2") -> np.n
         norm = np.max(np.abs(matrix), axis=axis , keepdims=True )
     norm = np.where(norm==0, 1, norm)
     
-    return matrix/norm 
-        
+    return matrix/norm
